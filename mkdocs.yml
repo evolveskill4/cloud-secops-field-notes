@@ -1,0 +1,12 @@
+site_name: Cloud & SecOps Field Notes
+site_description: Practical open-source checklists for cloud IAM governance and network troubleshooting.
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: indigo
+    accent: cyan
+nav:
+  - Home: index.md
+  - IAM Least-Privilege Audit: iam-least-privilege-checklist.md
+  - Network Egress Debugging: network-egress-troubleshooting.md
